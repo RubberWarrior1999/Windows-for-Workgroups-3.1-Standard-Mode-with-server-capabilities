@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.EXE
+*.exe
+*.obj
+*.OBJ
+*.img
+*.IMG
+*.pwl
+*.PWL
+WFWSYS.CFG
+*.pcap
+*.log
+private/

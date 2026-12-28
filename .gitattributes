@@ -1,0 +1,4 @@
+# Preserve the input bytes used for the DOS build and recorded offsets.
+* -text
+*.png binary
+*.zip binary
